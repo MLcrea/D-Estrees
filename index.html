@@ -6,20 +6,21 @@
 <title>Mathilde Legrand · Candidature au poste de Responsable communication</title>
 <meta name="description" content="Candidature de Mathilde Legrand au poste de Responsable communication chez D’ESTRÉES.">
 <meta name="theme-color" content="#a7b9c8">
+
 <style>
 :root{
-  --accent:#a7b9c8;
-  --ink:#464742;
-  --paper:#f7f7f3;
-  --font:"Arial Nova",Arial,Helvetica,sans-serif;
-  color-scheme:light;
+--accent:#a7b9c8;
+--ink:#464742;
+--paper:#f7f7f3;
+--font:"Arial Nova",Arial,Helvetica,sans-serif;
+color-scheme:light;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
-  margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);
-  font-size:clamp(1rem,.96rem + .25vw,1.125rem);line-height:1.7;
-  -webkit-font-smoothing:antialiased;
+margin:0;background:var(--paper);color:var(--ink);font-family:var(--font);
+font-size:clamp(1rem,.96rem + .25vw,1.125rem);line-height:1.7;
+-webkit-font-smoothing:antialiased;
 }
 .wrap{width:min(100% - 2.5rem,42rem);margin-inline:auto}
 p{margin:0 0 1.3rem;text-align:justify;text-justify:inter-word;-webkit-hyphens:auto;hyphens:auto}
@@ -27,16 +28,25 @@ a{color:inherit}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 
 /* Bandeau bleu */
-.top{background:var(--accent);color:#fff;text-shadow:0 1px 2px rgba(70,71,66,.35)}
-.top .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;padding:1.3rem 0;
-  font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.top{
+background:var(--accent);color:#fff;
+text-shadow:0 1px 2px rgba(70,71,66,.35)
+}
+.top .wrap{
+display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+padding:1.3rem 0;font-size:.78rem;font-weight:700;
+letter-spacing:.14em;text-transform:uppercase
+}
 
 /* Titres */
 h1,h2{font-weight:700;line-height:1.15;letter-spacing:-.01em;margin:0}
 h1{font-size:clamp(2rem,1.3rem + 3.2vw,3.3rem)}
 h2{font-size:clamp(1.6rem,1.2rem + 1.9vw,2.4rem)}
 h3{font-size:1.45rem;margin:0;line-height:1.2}
-.rule{display:block;width:3.5rem;height:3px;background:var(--accent);margin:1.5rem 0 2rem;border:0}
+.rule{
+display:block;width:3.5rem;height:3px;background:var(--accent);
+margin:1.5rem 0 2rem;border:0
+}
 
 /* Sections */
 section{padding:clamp(4rem,12vh,8rem) 0}
@@ -44,263 +54,471 @@ section{padding:clamp(4rem,12vh,8rem) 0}
 .tint{background:rgba(167,185,200,.2)}
 
 /* Phrases de transition */
-.bridge{text-align:center;font-style:italic;font-size:1.1rem;padding:0 0 clamp(3rem,10vh,6rem)}
-.bridge::before{content:"";display:block;width:1px;height:3.2rem;background:var(--accent);margin:0 auto 1.4rem}
+.bridge{
+text-align:center;font-style:italic;font-size:1.1rem;
+padding:0 0 clamp(3rem,10vh,6rem)
+}
+.bridge::before{
+content:"";display:block;width:1px;height:3.2rem;
+background:var(--accent);margin:0 auto 1.4rem
+}
 .bridge p{margin:0;text-align:center}
 
 /* Indication de défilement */
 .cue{display:inline-flex;margin-top:2rem;color:var(--ink);opacity:.7}
 .cue svg{width:1.6rem;height:1.6rem;animation:bob 2.2s ease-in-out infinite}
-@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(6px)}}
+@keyframes bob{
+0%,100%{transform:translateY(0)}
+50%{transform:translateY(6px)}
+}
 
-/* Apparition au défilement (uniquement si le script est actif) */
-.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .8s ease,transform .8s ease}
+/* Apparition au défilement */
+.js .reveal{
+opacity:0;transform:translateY(18px);
+transition:opacity .8s ease,transform .8s ease
+}
 .js .reveal.is-in{opacity:1;transform:none}
 
 /* Le fil des quatre verbes */
 .thread{--p:1;position:relative;padding-left:3rem;margin-top:3rem}
-.thread::before{content:"";position:absolute;left:.7rem;top:.4rem;bottom:.4rem;width:2px;background:rgba(70,71,66,.15)}
-.thread::after{content:"";position:absolute;left:.7rem;top:.4rem;width:2px;
-  height:calc((100% - .8rem) * var(--p));background:var(--accent)}
+.thread::before{
+content:"";position:absolute;left:.7rem;top:.4rem;bottom:.4rem;
+width:2px;background:rgba(70,71,66,.15)
+}
+.thread::after{
+content:"";position:absolute;left:.7rem;top:.4rem;width:2px;
+height:calc((100% - .8rem) * var(--p));background:var(--accent)
+}
 .verb{position:relative;padding-bottom:3.2rem}
 .verb:last-child{padding-bottom:0}
-.verb .dot{position:absolute;left:-2.8rem;top:.3rem;width:1.1rem;height:1.1rem;border-radius:50%;
-  background:var(--paper);border:2px solid var(--accent);transition:background .5s ease}
+.verb .dot{
+position:absolute;left:-2.8rem;top:.3rem;width:1.1rem;height:1.1rem;
+border-radius:50%;background:var(--paper);border:2px solid var(--accent);
+transition:background .5s ease
+}
 .js .verb.is-in .dot{background:var(--accent)}
-.verb .tag{display:block;font-style:italic;margin:.2rem 0 .9rem;opacity:.85}
+.verb .tag{
+display:block;font-style:italic;margin:.2rem 0 .9rem;opacity:.85
+}
 
-/* Boutons : encadré bleu, ombre grise */
+/* Boutons */
 .actions{display:grid;gap:.9rem;margin-top:2.4rem}
 .btn{
-  display:flex;align-items:center;justify-content:space-between;gap:1rem;
-  padding:1rem 1.3rem;min-height:4.4rem;border-radius:4px;border:1px solid var(--accent);
-  background:var(--accent);color:#fff;text-decoration:none;text-shadow:0 1px 2px rgba(70,71,66,.35);
-  transition:transform .25s ease,box-shadow .25s ease;
+display:flex;align-items:center;justify-content:space-between;gap:1rem;
+padding:1rem 1.3rem;min-height:4.4rem;border-radius:4px;
+border:1px solid var(--accent);background:var(--accent);color:#fff;
+text-decoration:none;text-shadow:0 1px 2px rgba(70,71,66,.35);
+transition:transform .25s ease,box-shadow .25s ease
 }
-.btn-sub{font-size:.82rem;opacity:1}
+.btn:hover{
+transform:translateY(-2px);
+box-shadow:0 5px 15px rgba(70,71,66,.12)
+}
+
+/* Correction de l'empilement des textes */
+.btn-text{
+display:flex;
+flex-direction:column;
+align-items:flex-start;
+justify-content:center;
+min-width:0;
+line-height:1.35;
+}
+.btn-label{display:block;font-weight:700}
+.btn-sub{
+display:block;
+margin-top:.22rem;
+font-size:.82rem;
+opacity:.95;
+overflow-wrap:anywhere;
+}
+
 .mark{flex:none;width:4.6rem;height:2.6rem}
 .mark svg{width:100%;height:100%;overflow:visible}
-.paraphe path{fill:none;stroke:var(--ink);stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;
-  stroke-dasharray:1;stroke-dashoffset:1;transition:stroke-dashoffset .3s ease}
-.btn.is-done .paraphe path{stroke-dashoffset:0;transition:stroke-dashoffset .9s ease}
-.seal{opacity:0;transform:scale(.4);transform-box:fill-box;transform-origin:center;
-  transition:opacity .2s ease,transform .2s ease}
-.btn.is-done .seal{opacity:1;transform:scale(1);transition:opacity .3s ease,transform .5s cubic-bezier(.3,1.6,.5,1)}
+
+.paraphe path{
+fill:none;stroke:var(--ink);stroke-width:2.6;
+stroke-linecap:round;stroke-linejoin:round;
+stroke-dasharray:1;stroke-dashoffset:1;
+transition:stroke-dashoffset .3s ease
+}
+.btn.is-done .paraphe path{
+stroke-dashoffset:0;transition:stroke-dashoffset .9s ease
+}
+.seal{
+opacity:0;transform:scale(.4);transform-box:fill-box;
+transform-origin:center;transition:opacity .2s ease,transform .2s ease
+}
+.btn.is-done .seal{
+opacity:1;transform:scale(1);
+transition:opacity .3s ease,transform .5s cubic-bezier(.3,1.6,.5,1)
+}
 .seal .wax{fill:var(--ink)}
 .seal .ring{fill:none;stroke:var(--paper);stroke-width:1.5}
-.seal text{fill:var(--paper);font-family:var(--font);font-weight:700;font-size:12px}
+.seal text{
+fill:var(--paper);font-family:var(--font);
+font-weight:700;font-size:12px
+}
 
-footer{padding:2rem 0 4rem;font-size:.95rem}
-footer .wrap{border-top:1px solid rgba(167,185,200,.7);padding-top:1.6rem}
-footer p{text-align:left}
+/* Footer assorti au header */
+footer{
+background:var(--accent);
+color:#fff;
+text-shadow:0 1px 2px rgba(70,71,66,.25);
+padding:2.2rem 0 2.4rem;
+font-size:.95rem;
+}
+footer .wrap{
+display:flex;
+justify-content:space-between;
+align-items:center;
+gap:1.5rem;
+flex-wrap:wrap;
+}
+footer p{
+margin:0;
+text-align:left;
+}
+.footer-message{
+font-size:.78rem;
+font-weight:700;
+letter-spacing:.12em;
+text-transform:uppercase;
+}
+.footer-signature{
+display:flex;
+align-items:center;
+gap:.65rem;
+font-size:.9rem;
+letter-spacing:.08em;
+font-weight:600;
+}
+.footer-pen{
+width:2rem;
+height:2rem;
+overflow:visible;
+}
+.footer-pen path{
+fill:none;
+stroke:var(--ink);
+stroke-width:1.6;
+stroke-linecap:round;
+stroke-linejoin:round;
+}
+.footer-pen .writing-line{
+stroke-dasharray:24;
+stroke-dashoffset:24;
+animation:write 3.5s ease-in-out infinite;
+}
+.footer-pen .pen{
+transform-origin:30px 25px;
+animation:penMove 3.5s ease-in-out infinite;
+}
+@keyframes write{
+0%,10%{stroke-dashoffset:24}
+65%,85%{stroke-dashoffset:0}
+100%{stroke-dashoffset:0}
+}
+@keyframes penMove{
+0%,10%{transform:translate(0,0) rotate(0)}
+65%,85%{transform:translate(-5px,3px) rotate(-8deg)}
+100%{transform:translate(0,0) rotate(0)}
+}
 
-.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+/* Accessibilité */
+.sr-only{
+position:absolute;width:1px;height:1px;overflow:hidden;
+clip:rect(0 0 0 0);white-space:nowrap
+}
+
+@media(max-width:480px){
+.top .wrap{font-size:.68rem}
+footer .wrap{
+flex-direction:column;
+align-items:flex-start;
+gap:.8rem
+}
+.btn{padding:1rem}
+.mark{width:3.5rem}
+}
 
 @media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  *{transition:none !important;animation:none !important}
+html{scroll-behavior:auto}
+*,*::before,*::after{
+transition:none !important;
+animation:none !important
+}
 }
 </style>
 </head>
+
 <body>
 
 <header class="top">
-  <div class="wrap">
-    <span>Mathilde Legrand</span>
-    <span>Candidature · Responsable communication</span>
-  </div>
+<div class="wrap">
+<span>Mathilde Legrand</span>
+<span>Candidature · Responsable communication</span>
+</div>
 </header>
 
 <main>
 
 <!-- 1. Leur besoin -->
 <section class="hero" aria-labelledby="t1">
-  <div class="wrap">
-    <h1 id="t1" class="reveal">Donner une voix à D’ESTRÉES</h1>
-    <span class="rule reveal" aria-hidden="true"></span>
+<div class="wrap">
+<h1 id="t1" class="reveal">Donner une voix à D’ESTRÉES</h1>
+<span class="rule reveal" aria-hidden="true"></span>
 
-  <p class="reveal">Dans les moments où les repères vacillent et où chaque décision engage la suite, prendre du recul et discerner l'essentiel devient déterminant. C'est précisément dans ces situations que votre cabinet accompagne les dirigeants. À la croisée du conseil stratégique et de l'action, votre méthode issue de l'état-major repose sur une exigence particulière : transformer la réflexion en mouvement, et les idées en réalisations concrètes. Trouver les mots justes pour donner à voir cette singularité, sans jamais en simplifier la richesse, est un travail que je serais heureuse de mener.</p>
+<p class="reveal">Dans les moments où les repères vacillent et où chaque décision engage la suite, prendre du recul et discerner l'essentiel devient déterminant. C'est précisément dans ces situations que votre cabinet accompagne les dirigeants. À la croisée du conseil stratégique et de l'action, votre méthode issue de l'état-major repose sur une exigence particulière : transformer la réflexion en mouvement, et les idées en réalisations concrètes. Trouver les mots justes pour donner à voir cette singularité, sans jamais en simplifier la richesse, est un travail que je serais heureuse de mener.</p>
 
 <p class="reveal">La communication consiste, à mes yeux, à rendre une expertise lisible et accessible à ceux qui en ont besoin. Celle d’un cabinet comme le vôtre ne se devine pas de l’extérieur ; elle se raconte, avec justesse et sans jargon, à des dirigeants qui n’ont pas une minute de trop. Ce travail de traduction, patient et exigeant, est exactement celui que j’aime.</p>
 
 <p class="reveal">Ayant dirigé seule ma propre activité pendant six ans, je sais ce que pèse une décision que l’on prend sans filet, et ce que change, à ce moment-là, un regard extérieur qui voit juste. Je comprends d’où viennent ceux que vous accompagnez&nbsp;; j’aimerais raconter ce que vous faites pour eux.</p>
-   
-    <a class="cue reveal" href="#profil" aria-label="Poursuivre la lecture">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg>
-    </a>
-  </div>
+
+<a class="cue reveal" href="#profil" aria-label="Poursuivre la lecture">
+<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<path d="M5 9l7 7 7-7"/>
+</svg>
+</a>
+</div>
 </section>
 
-<div class="bridge wrap reveal"><p>Quelques mots sur celle qui vous écrit.</p></div>
-  
+<div class="bridge wrap reveal">
+<p>Quelques mots sur celle qui vous écrit.</p>
+</div>
+
 <!-- 2. Qui je suis -->
 <section id="profil" aria-labelledby="t2">
-  <div class="wrap">
-    <h2 id="t2" class="reveal">Treize années à relier les idées et leurs publics</h2>
-    <span class="rule reveal" aria-hidden="true"></span>
+<div class="wrap">
+<h2 id="t2" class="reveal">Treize années à relier les idées et leurs publics</h2>
+<span class="rule reveal" aria-hidden="true"></span>
 
-    <p class="reveal">Depuis treize ans, je conçois et je pilote des stratégies de communication au service de projets qui ont du sens. Ce qui m’anime, c’est de créer des ponts entre les idées et les publics, entre les valeurs d’une structure et la manière dont elle se fait entendre.</p>
+<p class="reveal">Depuis treize ans, je conçois et je pilote des stratégies de communication au service de projets qui ont du sens. Ce qui m’anime, c’est de créer des ponts entre les idées et les publics, entre les valeurs d’une structure et la manière dont elle se fait entendre.</p>
 
-<p class="reveal">Mon dernier poste m'a placée au plus près des publics que votre cabinet accompagne : les dirigeants. J'ai créé et piloté le pôle communication de la Fédération du BTP du Finistère, structure qui conseille les chefs d'entreprise du Bâtiment sur des sujets aussi variés que le droit social, les ressources humaines ou encore la réglementation. Des matières denses, parfois austères, qu'un dirigeant consulte entre deux rendez-vous. Mon rôle était d'en extraire l'essentiel, de trouver le bon angle et de formuler des messages immédiatement compréhensibles, sans en sacrifier les nuance. Newsletter repensée, présence LinkedIn travaillée, échanges quotidiens avec la direction : le lecteur, lui, est le même que le vôtre, un dirigeant pressé qui attend du concret. J'en connais les contraintes et les attentes.</p>
-    
-    <p class="reveal">Ce que j’aime dans ce métier, c’est donner de la cohérence à des univers complexes et voir un message trouver son public. Curieuse et rigoureuse, je garde mon sang-froid quand les échéances se resserrent, et je prends le temps de comprendre une structure avant de parler en son nom ; c’est ce qui rend, je crois, une communication sincère. J'aime également transmettre : pendant près de deux ans, j'ai accompagné une assistante communication dans son développement. Je suis convaincue qu'une équipe qui grandit ensemble produit des résultats bien au-delà de la somme de ses parties</p>
+<p class="reveal">Mon dernier poste m'a placée au plus près des publics que votre cabinet accompagne : les dirigeants. J'ai créé et piloté le pôle communication de la Fédération du BTP du Finistère, structure qui conseille les chefs d'entreprise du Bâtiment sur des sujets aussi variés que le droit social, les ressources humaines ou encore la réglementation. Des matières denses, parfois austères, qu'un dirigeant consulte entre deux rendez-vous. Mon rôle était d'en extraire l'essentiel, de trouver le bon angle et de formuler des messages assez clairs et pertinents à leur première lecture. Newsletter repensée, présence LinkedIn travaillée, échanges quotidiens avec la direction : le lecteur, lui, est le même que le vôtre, un dirigeant pressé qui attend du concret. J'en connais les contraintes et les attentes.</p>
 
-    <p class="reveal">Hors du bureau, la littérature de l'Imaginaire et le cinéma nourrissent mon goût pour les récits ; le graphisme et les arts visuels, mon attention à ce que les images disent parfois mieux que les mots. J'ai également tenu un blog littéraire, où chaque chronique de mille mots devait retenir un lecteur jusqu'à la dernière ligne. Je n’ai jamais cessé de transposer cette exigence dans mon métier : toute publication mérite une accroche qui retient et une chute qui reste.</p>
-  </div>
+<p class="reveal">Ce que j’aime dans ce métier, c’est donner de la cohérence à des univers complexes et voir un message trouver son public. Curieuse et rigoureuse, je garde mon sang-froid quand les échéances se resserrent, et je prends le temps de comprendre une structure avant de parler en son nom ; c’est ce qui rend, je crois, une communication sincère. J'aime également transmettre : pendant près de deux ans, j'ai accompagné une assistante communication dans son développement. Je suis convaincue qu'une équipe qui grandit ensemble produit des résultats bien au-delà de la somme de ses parties.</p>
+
+<p class="reveal">Hors du bureau, la littérature de l'Imaginaire et le cinéma nourrissent mon goût pour les récits ; le graphisme et les arts visuels, mon attention à ce que les images disent parfois mieux que les mots. J'ai également tenu un blog littéraire, où chaque chronique de mille mots devait retenir un lecteur jusqu'à la dernière ligne. Je n’ai jamais cessé de transposer cette exigence dans mon métier : toute publication mérite une accroche qui retient et une chute qui reste.</p>
+</div>
 </section>
 
-<div class="bridge wrap reveal"><p>Votre méthode tient en quatre verbes&nbsp;; voici comment je les conjuguerais.</p></div>
+<div class="bridge wrap reveal">
+<p>Votre méthode tient en quatre verbes&nbsp;; voici comment je les conjuguerais.</p>
+</div>
 
 <!-- 3. Les quatre verbes -->
 <section id="methode" class="tint" aria-labelledby="t3">
-  <div class="wrap">
-    <h2 id="t3" class="reveal">Vos quatre verbes, ma façon de les conjuguer</h2>
-    <span class="rule reveal" aria-hidden="true"></span>
+<div class="wrap">
+<h2 id="t3" class="reveal">Vos quatre verbes, ma façon de les conjuguer</h2>
+<span class="rule reveal" aria-hidden="true"></span>
 
-    <p class="reveal">Auditer, concevoir, agir, ancrer&nbsp;: ces quatre verbes disent déjà une méthode. Voici la manière dont je les ferais vivre côté communication.</p>
+<p class="reveal">Auditer, concevoir, agir, ancrer&nbsp;: ces quatre verbes disent déjà une méthode. Voici la manière dont je les ferais vivre côté communication.</p>
 
-    <div class="thread" id="thread">
+<div class="thread" id="thread">
 
-      <article class="verb reveal">
-        <span class="dot" aria-hidden="true"></span>
-        <h3>Auditer</h3>
-        <span class="tag">Regarder avant d’écrire</span>
-        <p>Avant d’écrire une ligne, je prends le temps de lire&nbsp;: ce que le cabinet dit de lui, ce que ses clients en retiennent, ce que disent ses pairs. Un audit de communication, c’est un état des lieux honnête, de l’image au positionnement, des messages aux canaux, qui fait apparaître ce qui est déjà bien dit et ce qui reste implicite.</p>
-      </article>
+<article class="verb reveal">
+<span class="dot" aria-hidden="true"></span>
+<h3>Auditer</h3>
+<span class="tag">Regarder avant d’écrire</span>
+<p>Avant d’écrire une ligne, je prends le temps de lire&nbsp;: ce que le cabinet dit de lui, ce que ses clients en retiennent, ce que disent ses pairs. Un audit de communication, c’est un état des lieux honnête, de l’image au positionnement, des messages aux canaux, qui fait apparaître ce qui est déjà bien dit et ce qui reste implicite.</p>
+</article>
 
-      <article class="verb reveal">
-        <span class="dot" aria-hidden="true"></span>
-        <h3>Concevoir</h3>
-        <span class="tag">Choisir ce que l’on raconte</span>
-        <p>De ce constat naît une stratégie&nbsp;: des cibles identifiées, une promesse claire, un ton qui ressemble à la maison, et une ligne éditoriale qui dit de quoi l’on parle, comment et à quel rythme. J’aime qu’elle tienne sur une page&nbsp;; une stratégie que personne ne relit ne fédère personne.</p>
-      </article>
+<article class="verb reveal">
+<span class="dot" aria-hidden="true"></span>
+<h3>Concevoir</h3>
+<span class="tag">Choisir ce que l’on raconte</span>
+<p>De ce constat naît une stratégie&nbsp;: des cibles identifiées, une promesse claire, un ton qui ressemble à la maison, et une ligne éditoriale qui dit de quoi l’on parle, comment et à quel rythme. J’aime qu’elle tienne sur une page&nbsp;; une stratégie que personne ne relit ne fédère personne.</p>
+</article>
 
-      <article class="verb reveal">
-        <span class="dot" aria-hidden="true"></span>
-        <h3>Agir</h3>
-        <span class="tag">Écrire pour être lu</span>
-        <p>Vient alors le temps de la plume&nbsp;: articles, newsletters, communiqués, publications LinkedIn, relations presse. Chaque contenu a un lecteur précis, un message qui compte et une raison d’exister&nbsp;; je rédige, je fais relire, je valide, avec la même attention pour la virgule que pour le calendrier.</p>
-      </article>
+<article class="verb reveal">
+<span class="dot" aria-hidden="true"></span>
+<h3>Agir</h3>
+<span class="tag">Écrire pour être lu</span>
+<p>Vient alors le temps de la plume&nbsp;: articles, newsletters, communiqués, publications LinkedIn, relations presse. Chaque contenu a un lecteur précis, un message qui compte et une raison d’exister&nbsp;; je rédige, je fais relire, je valide, avec la même attention pour la virgule que pour le calendrier.</p>
+</article>
 
-      <article class="verb reveal">
-        <span class="dot" aria-hidden="true"></span>
-        <h3>Ancrer</h3>
-        <span class="tag">Faire durer ce qui fonctionne</span>
-        <p>Une communication se juge dans le temps. Je suis la portée, l’engagement, le taux d’ouverture et les retombées presse, je les lis sans complaisance et j’ajuste le cap&nbsp;; ce qui fonctionne se renforce, ce qui ne fonctionne pas se dit et se change. C’est ainsi qu’une voix devient une habitude, puis une signature.</p>
-      </article>
+<article class="verb reveal">
+<span class="dot" aria-hidden="true"></span>
+<h3>Ancrer</h3>
+<span class="tag">Faire durer ce qui fonctionne</span>
+<p>Une communication se juge dans le temps. Je suis la portée, l’engagement, le taux d’ouverture et les retombées presse, je les lis sans complaisance et j’ajuste le cap&nbsp;; ce qui fonctionne se renforce, ce qui ne fonctionne pas se dit et se change. C’est ainsi qu’une voix devient une habitude, puis une signature.</p>
+</article>
 
-    </div>
-  </div>
+</div>
+</div>
 </section>
 
-<div class="bridge wrap reveal"><p>Une méthode se discute mieux à plusieurs.</p></div>
+<div class="bridge wrap reveal">
+<p>Une méthode se discute mieux à plusieurs.</p>
+</div>
 
 <!-- 4. Contact -->
 <section id="contact" aria-labelledby="t4" style="padding-top:0">
-  <div class="wrap">
-    <h2 id="t4" class="reveal">La suite s’écrit ensemble</h2>
-    <span class="rule reveal" aria-hidden="true"></span>
+<div class="wrap">
+<h2 id="t4" class="reveal">La suite s’écrit ensemble</h2>
+<span class="rule reveal" aria-hidden="true"></span>
 
-<p class="reveal">Voilà pour la plume ; le reste se dit mieux de vive voix. <br>Ce que je cherche aujourd'hui, c'est une équipe avec qui construire, une vision à faire connaître et des dirigeants à accompagner au plus près de leurs décisions. Votre cabinet réunit précisément ces trois dimensions. C'est sur ce terrain que j'ai envie de m'investir. <br>Echangeons !</p>
-    
-    <div class="actions reveal">
+<p class="reveal">Voilà pour la plume ; le reste se dit mieux de vive voix. <br>Ce que je cherche aujourd'hui, c'est une équipe avec qui construire, une vision à faire connaître et des dirigeants à accompagner au plus près de leurs décisions. Votre cabinet réunit précisément ces trois dimensions. C'est sur ce terrain que j'ai envie de m'investir. Parlons-en ; toutes les informations pour me joindre se trouvent ci-dessous :</p>
 
-      <a class="btn" href="assets/lettre-de-motivation.pdf" download="Lettre de motivation - Mathilde Legrand.pdf" data-done="Pli remis, et visé.">
-        <span class="btn-text"><span class="btn-label">Ma lettre de motivation</span><span class="btn-sub">Format PDF</span></span>
-        <span class="mark paraphe" aria-hidden="true"><svg viewBox="0 0 90 50"><path pathLength="1" d="M6 36 C 16 8, 26 6, 24 26 C 23 40, 14 44, 34 20 C 46 6, 52 10, 50 24 C 49 34, 60 36, 84 12"/></svg></span>
-      </a>
+<div class="actions reveal">
 
-      <a class="btn" href="assets/cv.pdf" download="CV - Mathilde Legrand.pdf" data-done="Dossier transmis. Bonne lecture.">
-        <span class="btn-text"><span class="btn-label">Mon CV</span><span class="btn-sub">Format PDF</span></span>
-        <span class="mark paraphe" aria-hidden="true"><svg viewBox="0 0 90 50"><path pathLength="1" d="M6 36 C 16 8, 26 6, 24 26 C 23 40, 14 44, 34 20 C 46 6, 52 10, 50 24 C 49 34, 60 36, 84 12"/></svg></span>
-      </a>
+<a class="btn" href="assets/lettre-de-motivation.pdf" download="Lettre de motivation - Mathilde Legrand.pdf" data-done="Pli remis, et visé.">
+<span class="btn-text">
+<span class="btn-label">Ma lettre de motivation</span>
+<span class="btn-sub">Format PDF</span>
+</span>
+<span class="mark paraphe" aria-hidden="true">
+<svg viewBox="0 0 90 50">
+<path pathLength="1" d="M6 36 C 16 8, 26 6, 24 26 C 23 40, 14 44, 34 20 C 46 6, 52 10, 50 24 C 49 34, 60 36, 84 12"/>
+</svg>
+</span>
+</a>
 
-      <a class="btn" href="mailto:mlegrand.crea@gmail.com?subject=Candidature%20au%20poste%20de%20Responsable%20communication" data-done="Message en route.">
-        <span class="btn-text"><span class="btn-label">M’écrire</span><span class="btn-sub">mlegrand.crea@gmail.com</span></span>
-        <span class="mark" aria-hidden="true">
-          <svg viewBox="0 0 50 50"><g class="seal"><circle class="wax" cx="25" cy="25" r="19"/><circle class="ring" cx="25" cy="25" r="13.5"/><text x="25" y="25" text-anchor="middle" dominant-baseline="central">ML</text></g></svg>
-        </span>
-      </a>
+<a class="btn" href="assets/cv.pdf" download="CV - Mathilde Legrand.pdf" data-done="Dossier transmis. Bonne lecture.">
+<span class="btn-text">
+<span class="btn-label">Mon CV</span>
+<span class="btn-sub">Format PDF</span>
+</span>
+<span class="mark paraphe" aria-hidden="true">
+<svg viewBox="0 0 90 50">
+<path pathLength="1" d="M6 36 C 16 8, 26 6, 24 26 C 23 40, 14 44, 34 20 C 46 6, 52 10, 50 24 C 49 34, 60 36, 84 12"/>
+</svg>
+</span>
+</a>
 
-      <a class="btn" href="https://www.linkedin.com/in/mathildelegrandcrea/" target="_blank" rel="noopener noreferrer" data-done="Au plaisir de vous y croiser.">
-        <span class="btn-text"><span class="btn-label">Me retrouver sur LinkedIn</span><span class="btn-sub">Connectons-nous<span class="sr-only"> (s’ouvre dans un nouvel onglet)</span></span></span>
-        <span class="mark paraphe" aria-hidden="true"><svg viewBox="0 0 90 50"><path pathLength="1" d="M6 36 C 16 8, 26 6, 24 26 C 23 40, 14 44, 34 20 C 46 6, 52 10, 50 24 C 49 34, 60 36, 84 12"/></svg></span>
-      </a>
+<a class="btn" href="mailto:mlegrand.crea@gmail.com?subject=Candidature%20au%20poste%20de%20Responsable%20communication" data-done="Message en route.">
+<span class="btn-text">
+<span class="btn-label">M’écrire</span>
+<span class="btn-sub">mlegrand.crea@gmail.com</span>
+</span>
+<span class="mark" aria-hidden="true">
+<svg viewBox="0 0 50 50">
+<g class="seal">
+<circle class="wax" cx="25" cy="25" r="19"/>
+<circle class="ring" cx="25" cy="25" r="13.5"/>
+<text x="25" y="25" text-anchor="middle" dominant-baseline="central">ML</text>
+</g>
+</svg>
+</span>
+</a>
 
-    </div>
-    <p class="sr-only" id="live" aria-live="polite"></p>
-  </div>
+<a class="btn" href="https://www.linkedin.com/in/mathildelegrandcrea/" target="_blank" rel="noopener noreferrer" data-done="Au plaisir de vous y croiser.">
+<span class="btn-text">
+<span class="btn-label">Me retrouver sur LinkedIn</span>
+<span class="btn-sub">Connectons-nous<span class="sr-only"> (s’ouvre dans un nouvel onglet)</span></span>
+</span>
+<span class="mark paraphe" aria-hidden="true">
+<svg viewBox="0 0 90 50">
+<path pathLength="1" d="M6 36 C 16 8, 26 6, 24 26 C 23 40, 14 44, 34 20 C 46 6, 52 10, 50 24 C 49 34, 60 36, 84 12"/>
+</svg>
+</span>
+</a>
+
+</div>
+
+<p class="sr-only" id="live" aria-live="polite"></p>
+</div>
 </section>
 
 </main>
 
 <footer>
-  <div class="wrap">
-    <p>Au plaisir d’échanger bientôt.</p>
-    <p>Mathilde Legrand</p>
-  </div>
+<div class="wrap">
+<p class="footer-message">Au plaisir de vous rencontrer prochainement !</p>
+
+<div class="footer-signature">
+<svg class="footer-pen" viewBox="0 0 50 50" fill="none" aria-hidden="true">
+<g class="pen">
+<path d="M13 34 L34 9 C36 7 39 7 41 9 C43 11 42 14 40 16 L19 39 L11 41 Z"/>
+<path d="M11 41 L14 32"/>
+<path d="M19 39 L11 41"/>
+<path d="M32 12 L39 19"/>
+</g>
+<path class="writing-line" d="M5 45 C12 41 19 46 26 43 C33 40 39 44 46 41"/>
+</svg>
+<span>Mathilde Legrand</span>
+</div>
+</div>
 </footer>
 
 <script>
 (function () {
-  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var live = document.getElementById('live');
+var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+var live = document.getElementById('live');
 
-  /* Boutons : le message au clic (le téléchargement ou le lien se fait normalement) */
-  var btns = document.querySelectorAll('.btn');
-  Array.prototype.forEach.call(btns, function (b) {
-    b.addEventListener('click', function () {
-      if (b.classList.contains('is-done')) { return; }
-      var label = b.querySelector('.btn-label');
-      var original = label.textContent;
-      var msg = b.getAttribute('data-done');
-      b.classList.add('is-done');
-      label.textContent = msg;
-      if (live) { live.textContent = msg; }
-      setTimeout(function () {
-        b.classList.remove('is-done');
-        label.textContent = original;
-      }, 3800);
-    });
-  });
+/* Boutons : message au clic */
+var btns = document.querySelectorAll('.btn');
 
-  /* Apparition progressive : désactivée si l'on préfère moins d'animations
-     ou si le navigateur est trop ancien, auquel cas tout s'affiche d'emblée. */
-  if (reduce || !('IntersectionObserver' in window)) { return; }
-  document.documentElement.classList.add('js');
+Array.prototype.forEach.call(btns, function (b) {
+b.addEventListener('click', function () {
+if (b.classList.contains('is-done')) { return; }
 
-  var io = new IntersectionObserver(function (entries) {
-    var n = 0;
-    entries.forEach(function (e) {
-      if (e.isIntersecting) {
-        e.target.style.transitionDelay = (n * 120) + 'ms';
-        e.target.classList.add('is-in');
-        io.unobserve(e.target);
-        n++;
-      }
-    });
-  }, { threshold: 0.15, rootMargin: '0px 0px -6% 0px' });
+var label = b.querySelector('.btn-label');
+var original = label.textContent;
+var msg = b.getAttribute('data-done');
 
-  Array.prototype.forEach.call(document.querySelectorAll('.reveal'), function (el) { io.observe(el); });
+b.classList.add('is-done');
+label.textContent = msg;
 
-  /* Le fil des quatre verbes se trace à mesure que l'on descend */
-  var thread = document.getElementById('thread');
-  var ticking = false;
-  function update() {
-    var r = thread.getBoundingClientRect();
-    var p = (window.innerHeight * 0.65 - r.top) / r.height;
-    p = Math.max(0, Math.min(1, p));
-    thread.style.setProperty('--p', p.toFixed(3));
-    ticking = false;
-  }
-  function onScroll() {
-    if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
-  }
-  thread.style.setProperty('--p', 0);
-  window.addEventListener('scroll', onScroll, { passive: true });
-  window.addEventListener('resize', onScroll);
-  update();
+if (live) { live.textContent = msg; }
+
+setTimeout(function () {
+b.classList.remove('is-done');
+label.textContent = original;
+}, 3800);
+});
+});
+
+/* Apparition progressive */
+if (reduce || !('IntersectionObserver' in window)) { return; }
+
+document.documentElement.classList.add('js');
+
+var io = new IntersectionObserver(function (entries) {
+var n = 0;
+
+entries.forEach(function (e) {
+if (e.isIntersecting) {
+e.target.style.transitionDelay = (n * 120) + 'ms';
+e.target.classList.add('is-in');
+io.unobserve(e.target);
+n++;
+}
+});
+}, { threshold: 0.15, rootMargin: '0px 0px -6% 0px' });
+
+Array.prototype.forEach.call(document.querySelectorAll('.reveal'), function (el) {
+io.observe(el);
+});
+
+/* Le fil des quatre verbes se trace au défilement */
+var thread = document.getElementById('thread');
+var ticking = false;
+
+function update() {
+var r = thread.getBoundingClientRect();
+var p = (window.innerHeight * 0.65 - r.top) / r.height;
+
+p = Math.max(0, Math.min(1, p));
+thread.style.setProperty('--p', p.toFixed(3));
+ticking = false;
+}
+
+function onScroll() {
+if (!ticking) {
+ticking = true;
+window.requestAnimationFrame(update);
+}
+}
+
+thread.style.setProperty('--p', 0);
+window.addEventListener('scroll', onScroll, { passive: true });
+window.addEventListener('resize', onScroll);
+update();
+
 })();
 </script>
+
 </body>
 </html>

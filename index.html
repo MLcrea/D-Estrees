@@ -64,14 +64,6 @@ background:var(--accent);margin:0 auto 1.4rem
 }
 .bridge p{margin:0;text-align:center}
 
-/* Indication de défilement */
-.cue{display:inline-flex;margin-top:2rem;color:var(--ink);opacity:.7}
-.cue svg{width:1.6rem;height:1.6rem;animation:bob 2.2s ease-in-out infinite}
-@keyframes bob{
-0%,100%{transform:translateY(0)}
-50%{transform:translateY(6px)}
-}
-
 /* Apparition au défilement */
 .js .reveal{
 opacity:0;transform:translateY(18px);
@@ -168,6 +160,7 @@ text-shadow:0 1px 2px rgba(70,71,66,.25);
 padding:2.2rem 0 2.4rem;
 font-size:.95rem;
 }
+
 footer .wrap{
 display:flex;
 justify-content:space-between;
@@ -175,54 +168,58 @@ align-items:center;
 gap:1.5rem;
 flex-wrap:wrap;
 }
+
 footer p{
 margin:0;
 text-align:left;
 }
+
 .footer-message{
-font-size:.78rem;
-font-weight:700;
-letter-spacing:.12em;
-text-transform:uppercase;
+font-size:.95rem;
+font-weight:400;
+letter-spacing:.01em;
+text-transform:none;
 }
+
 .footer-signature{
 display:flex;
 align-items:center;
-gap:.65rem;
-font-size:.9rem;
-letter-spacing:.08em;
-font-weight:600;
+gap:.8rem;
+font-size:.82rem;
+letter-spacing:.14em;
+font-weight:700;
+text-transform:uppercase;
 }
-.footer-pen{
-width:2rem;
-height:2rem;
+
+.footer-flower{
+width:2.3rem;
+height:2.3rem;
+flex:none;
 overflow:visible;
+transform-origin:50% 85%;
+animation:sunflower-sway 4s ease-in-out infinite;
 }
-.footer-pen path{
+
+.footer-flower .petals{
+fill:#747873;
+stroke:#464742;
+stroke-width:.7;
+}
+
+.footer-flower .center{
+fill:#464742;
+}
+
+.footer-flower .stem{
 fill:none;
-stroke:var(--ink);
-stroke-width:1.6;
+stroke:#747873;
+stroke-width:1.8;
 stroke-linecap:round;
-stroke-linejoin:round;
 }
-.footer-pen .writing-line{
-stroke-dasharray:24;
-stroke-dashoffset:24;
-animation:write 3.5s ease-in-out infinite;
-}
-.footer-pen .pen{
-transform-origin:30px 25px;
-animation:penMove 3.5s ease-in-out infinite;
-}
-@keyframes write{
-0%,10%{stroke-dashoffset:24}
-65%,85%{stroke-dashoffset:0}
-100%{stroke-dashoffset:0}
-}
-@keyframes penMove{
-0%,10%{transform:translate(0,0) rotate(0)}
-65%,85%{transform:translate(-5px,3px) rotate(-8deg)}
-100%{transform:translate(0,0) rotate(0)}
+
+@keyframes sunflower-sway{
+0%,100%{transform:rotate(-5deg)}
+50%{transform:rotate(5deg)}
 }
 
 /* Accessibilité */
@@ -269,17 +266,12 @@ animation:none !important
 <h1 id="t1" class="reveal">Donner une voix à D’ESTRÉES</h1>
 <span class="rule reveal" aria-hidden="true"></span>
 
-<p class="reveal">Dans les moments où les repères vacillent et où chaque décision engage la suite, prendre du recul et discerner l'essentiel devient déterminant. C'est précisément dans ces situations que votre cabinet accompagne les dirigeants. À la croisée du conseil stratégique et de l'action, votre méthode issue de l'état-major repose sur une exigence particulière : transformer la réflexion en mouvement, et les idées en réalisations concrètes. Trouver les mots justes pour donner à voir cette singularité, sans jamais en simplifier la richesse, est un travail que je serais heureuse de mener.</p>
+<p class="reveal">Trouver les mots justes pour donner à voir cette singularité, sans jamais en simplifier la richesse, est un travail que je serais heureuse de mener.</p>
 
-<p class="reveal">La communication consiste, à mes yeux, à rendre une expertise lisible et accessible à ceux qui en ont besoin. Celle d’un cabinet comme le vôtre ne se devine pas de l’extérieur ; elle se raconte, avec justesse et sans jargon, à des dirigeants qui n’ont pas une minute de trop. Ce travail de traduction, patient et exigeant, est exactement celui que j’aime.</p>
+<p class="reveal">La communication consiste, à mes yeux, à rendre une expertise lisible et accessible à ceux qui en ont besoin. Celle d’un cabinet comme le vôtre ne se devine pas de l’extérieur ; elle se raconte, avec justesse et sans jargon, à des dirigeants qui n’ont pas une minute de trop.</p>
 
 <p class="reveal">Ayant dirigé seule ma propre activité pendant six ans, je sais ce que pèse une décision que l’on prend sans filet, et ce que change, à ce moment-là, un regard extérieur qui voit juste. Je comprends d’où viennent ceux que vous accompagnez&nbsp;; j’aimerais raconter ce que vous faites pour eux.</p>
 
-<a class="cue reveal" href="#profil" aria-label="Poursuivre la lecture">
-<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M5 9l7 7 7-7"/>
-</svg>
-</a>
 </div>
 </section>
 
@@ -425,20 +417,37 @@ animation:none !important
 
 <footer>
 <div class="wrap">
-<p class="footer-message">Au plaisir de vous rencontrer prochainement !</p>
+
+<p class="footer-message">
+Au plaisir de vous rencontrer prochainement !
+</p>
 
 <div class="footer-signature">
-<svg class="footer-pen" viewBox="0 0 50 50" fill="none" aria-hidden="true">
-<g class="pen">
-<path d="M13 34 L34 9 C36 7 39 7 41 9 C43 11 42 14 40 16 L19 39 L11 41 Z"/>
-<path d="M11 41 L14 32"/>
-<path d="M19 39 L11 41"/>
-<path d="M32 12 L39 19"/>
-</g>
-<path class="writing-line" d="M5 45 C12 41 19 46 26 43 C33 40 39 44 46 41"/>
-</svg>
 <span>Mathilde Legrand</span>
+
+<svg class="footer-flower" viewBox="0 0 50 60"
+xmlns="http://www.w3.org/2000/svg"
+aria-hidden="true">
+
+<path class="stem" d="M25 35 C25 44 22 49 19 56"/>
+<path class="stem" d="M23 47 C15 39 10 43 12 48 C16 51 20 50 23 47"/>
+
+<g class="petals">
+<ellipse cx="25" cy="8" rx="3.5" ry="7"/>
+<ellipse cx="25" cy="8" rx="3.5" ry="7" transform="rotate(45 25 25)"/>
+<ellipse cx="25" cy="8" rx="3.5" ry="7" transform="rotate(90 25 25)"/>
+<ellipse cx="25" cy="8" rx="3.5" ry="7" transform="rotate(135 25 25)"/>
+<ellipse cx="25" cy="8" rx="3.5" ry="7" transform="rotate(180 25 25)"/>
+<ellipse cx="25" cy="8" rx="3.5" ry="7" transform="rotate(225 25 25)"/>
+<ellipse cx="25" cy="8" rx="3.5" ry="7" transform="rotate(270 25 25)"/>
+<ellipse cx="25" cy="8" rx="3.5" ry="7" transform="rotate(315 25 25)"/>
+</g>
+
+<circle class="center" cx="25" cy="25" r="6.5"/>
+
+</svg>
 </div>
+
 </div>
 </footer>
 
